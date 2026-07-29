@@ -200,13 +200,13 @@ def style_fig(fig, height=380):
     fig.update_layout(
         paper_bgcolor=BG_COLOR,
         plot_bgcolor=BG_COLOR,
-        font=dict(family="Inter", color="#e2e8f0"),
+        font=dict(family="Inter", color="#1e293b"),
         height=height,
         margin=dict(l=16, r=16, t=40, b=16),
-        legend=dict(bgcolor="rgba(0,0,0,0)", bordercolor="rgba(255,255,255,0.08)"),
+        legend=dict(bgcolor="rgba(255,255,255,0.8)", bordercolor="#e2e8f0"),
     )
-    fig.update_xaxes(gridcolor="rgba(255,255,255,0.05)", zeroline=False)
-    fig.update_yaxes(gridcolor="rgba(255,255,255,0.05)", zeroline=False)
+    fig.update_xaxes(gridcolor="#e2e8f0", zeroline=False)
+    fig.update_yaxes(gridcolor="#e2e8f0", zeroline=False)
     return fig
 
 
@@ -374,12 +374,12 @@ fig_ts.add_trace(
 fig_ts.update_layout(
     title="Daily Transaction Count & Volume",
     paper_bgcolor=BG_COLOR, plot_bgcolor=BG_COLOR,
-    font=dict(family="Inter", color="#e2e8f0"),
+    font=dict(family="Inter", color="#1e293b"),
     height=360, margin=dict(l=16, r=16, t=40, b=16),
-    legend=dict(bgcolor="rgba(0,0,0,0)"),
+    legend=dict(bgcolor="rgba(255,255,255,0.8)", bordercolor="#e2e8f0"),
 )
-fig_ts.update_xaxes(gridcolor="rgba(255,255,255,0.05)")
-fig_ts.update_yaxes(gridcolor="rgba(255,255,255,0.05)")
+fig_ts.update_xaxes(gridcolor="#e2e8f0")
+fig_ts.update_yaxes(gridcolor="#e2e8f0")
 st.plotly_chart(fig_ts, use_container_width=True)
 
 # ── Daily trend insight ──
